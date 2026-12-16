@@ -1,9 +1,9 @@
 class SocktainerNext < Formula
-  version "1.6.1-next.202612161546-00d8937"
+  version "1.6.1-next.202612161935-18ab6ee"
   desc "Docker-compatible REST API on top of Apple container"
   homepage "https://github.com/socktainer/socktainer"
   url "https://github.com/socktainer/prereleases/releases/download/v#{version}/socktainer.zip"
-  sha256 "9b676a2d3186cef836e7862995407258812245c5009e24269ca18971e81766c5"
+  sha256 "6aeeb1f188cba9b3c719754718ff2aca2307ebcb11e1da6d55d31ce52fd26f06"
   livecheck do
     url(:url)
     strategy(:github_latest)
